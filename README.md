@@ -10,7 +10,7 @@ Use carefully - it still targets allies.
 
 ---
 
-##### Configuration
+### Configuration
 If the balance of the weapon doesn't feel right, it can be adjusted. Startup settings exist for:
 - Poison damage
 - Poison radius
@@ -19,12 +19,12 @@ If the balance of the weapon doesn't feel right, it can be adjusted. Startup set
 
 ---
 
-##### Compatibility
+### Compatibility
 If [Science Difficulty Overhaul: Military MK2 Science Pack](https://mods.factorio.com/mod/MilitaryMK2SciencePack?from=search) is installed, the Poison Capsule MK2 will be locked behind it.
 
 ---
 
-##### Extra
+### Extra
 I'm a student as well as a hobbyist, so support will greatly help me make time for development - none of my content is paywalled, but feel free to donate at:
 
 Ko-fi: https://ko-fi.com/hex351999
