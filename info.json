@@ -1,0 +1,13 @@
+{
+	"name": "h3-poison-capsule-mk2",
+	"version": "1.0.0",
+	"title": "Poison Capsule MK2",
+	"author": "hex3",
+	"factorio_version": "2.1",
+	"dependencies":
+	[
+		"base >= 2.0",
+		"?MilitaryMK2SciencePack"
+	],
+	"description": "An upgraded poison capsule which deals more damage and slows targets."
+}
